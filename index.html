@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certified Maintenance | HVAC Service in Mableton, GA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f172a;
+      --navy-soft: #1e293b;
+      --red: #b91c1c;
+      --blue: #1d4ed8;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --light: #f8fafc;
+      --white: #ffffff;
+      --border: #e5e7eb;
+      --shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+      --radius: 14px;
+      --max: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .nav-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.35rem;
+      color: white;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .brand-sub {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.72);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,0.8);
+      font-size: 0.97rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: white;
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--red);
+      color: white;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background: #991b1b;
+    }
+
+    .hero {
+      position: relative;
+      color: white;
+      padding: 88px 0 72px;
+      background: url('images/hvac-tech-door.jpg') center/cover no-repeat;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.88), rgba(23, 37, 84, 0.9));
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.78);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(2.4rem, 5vw, 4.2rem);
+      line-height: 1.02;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      letter-spacing: 0.5px;
+    }
+
+    .hero p {
+      max-width: 620px;
+      color: rgba(255,255,255,0.88);
+      font-size: 1.12rem;
+      margin-bottom: 28px;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      padding: 14px 22px;
+      font-weight: 700;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--red);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #991b1b;
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,0.08);
+      color: white;
+      border: 1px solid rgba(255,255,255,0.16);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.14);
+    }
+
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+      color: rgba(255,255,255,0.78);
+      font-size: 0.97rem;
+    }
+
+    .hero-card-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .hero-card {
+      background: white;
+      color: var(--text);
+      border-radius: 18px;
+      box-shadow: 0 20px 50px rgba(2, 8, 23, 0.28);
+      padding: 28px;
+    }
+
+    .hero-card h3 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.4rem;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      color: var(--navy);
+    }
+
+    .hero-card p {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 18px;
+    }
+
+    .info-list {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .info-row {
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--light);
+    }
+
+    .info-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .info-value {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .hero-note {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .hero-image {
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(2, 8, 23, 0.28);
+      background: white;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    section {
+      padding: 72px 0;
+    }
+
+    .section-kicker {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.05;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 16px;
+    }
+
+    .section-desc {
+      max-width: 700px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .owner-wrap {
+      display: grid;
+      grid-template-columns: 1fr 0.9fr;
+      gap: 34px;
+      align-items: start;
+    }
+
+    .owner-card,
+    .side-card,
+    .cta-box {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .owner-left {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .owner-photo {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .owner-photo img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+    }
+
+    .owner-card {
+      padding: 30px;
+    }
+
+    .owner-card h3,
+    .side-card h3,
+    .cta-box h3 {
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      color: var(--navy);
+      font-size: 1.5rem;
+      margin-bottom: 14px;
+    }
+
+    .owner-card p {
+      font-size: 1.06rem;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    .side-card {
+      padding: 28px;
+      background: var(--light);
+    }
+
+    .side-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .side-list li {
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      background: white;
+      border-radius: 10px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .services {
+      position: relative;
+      background: url('images/family-happy.jpg') center/cover no-repeat;
+      overflow: hidden;
+    }
+
+    .services::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(248, 250, 252, 0.93);
+    }
+
+    .services .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .services-grid {
+      margin-top: 34px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: rgba(255,255,255,0.94);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(4px);
+    }
+
+    .service-card h3 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.3rem;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .why-grid {
+      margin-top: 34px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .why-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      background: white;
+      box-shadow: var(--shadow);
+    }
+
+    .why-item h3 {
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      color: var(--navy);
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .why-item p {
+      color: var(--muted);
+    }
+
+    .areas {
+      background: var(--light);
+    }
+
+    .area-list {
+      margin-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .area-pill {
+      border: 1px solid var(--border);
+      background: white;
+      border-radius: 999px;
+      padding: 10px 16px;
+      font-weight: 600;
+      color: var(--navy-soft);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.05);
+    }
+
+    .cta-section {
+      padding: 80px 0;
+      background: linear-gradient(180deg, #111827 0%, #1e3a8a 100%);
+      color: white;
+    }
+
+    .cta-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .cta-photo {
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(2, 8, 23, 0.24);
+    }
+
+    .cta-photo img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+    }
+
+    .cta-box {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: none;
+      padding: 34px;
+      text-align: center;
+    }
+
+    .cta-box h3 {
+      color: white;
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 12px;
+    }
+
+    .cta-box p {
+      color: rgba(255,255,255,0.8);
+      max-width: 680px;
+      margin: 0 auto 24px;
+      font-size: 1.08rem;
+    }
+
+    footer {
+      background: #0b1120;
+      color: rgba(255,255,255,0.78);
+      padding: 44px 0 30px;
+    }
+
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 28px;
+      margin-bottom: 22px;
+    }
+
+    .footer-brand h3,
+    .footer-col h4 {
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      color: white;
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    .footer-brand p,
+    .footer-col p,
+    .footer-col a {
+      color: rgba(255,255,255,0.72);
+      font-size: 0.98rem;
+    }
+
+    .footer-col {
+      display: grid;
+      gap: 8px;
+      align-content: start;
+    }
+
+    .footer-bottom {
+      padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.55);
+    }
+
+    @media (max-width: 920px) {
+      .hero-inner,
+      .owner-wrap,
+      .services-grid,
+      .why-grid,
+      .footer-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-inner {
+        padding: 14px 18px;
+      }
+
+      .container {
+        padding: 0 18px;
+      }
+
+      .hero {
+        padding: 72px 0 56px;
+      }
+
+      section {
+        padding: 56px 0;
+      }
+
+      .nav-cta {
+        font-size: 0.92rem;
+        padding: 10px 14px;
+      }
+
+      .hero-card,
+      .owner-card,
+      .side-card,
+      .service-card,
+      .why-item,
+      .cta-box {
+        padding: 22px;
+      }
+
+      .hero-image img,
+      .owner-photo img,
+      .cta-photo img {
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="brand-name">Certified Maintenance</div>
+        <div class="brand-sub">Heating and Cooling Service in Mableton, GA</div>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#areas">Areas</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a class="nav-cta" href="tel:7704803351">(770) 480-3351</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <div class="hero-kicker">Local HVAC service in Mableton</div>
+        <h1>AC not cooling? We fix it.</h1>
+        <p>
+          If your system is acting up, we’ll figure out what’s wrong and get it handled.
+          No drawn out sales pitch. No guessing. Just straight answers and solid work.
+        </p>
+
+        <div class="hero-btns">
+          <a href="tel:7704803351" class="btn btn-primary">Call Now</a>
+          <a href="sms:7704803351" class="btn btn-secondary">Text for a Quote</a>
+        </div>
+
+        <div class="hero-points">
+          <span>Licensed and insured</span>
+          <span>Service for major brands</span>
+          <span>Repairs, installs, and maintenance</span>
+          <span>Residential and commercial</span>
+        </div>
+      </div>
+
+      <div class="hero-card-wrap">
+        <div class="hero-card">
+          <h3>Need HVAC help today?</h3>
+          <p>
+            Call or text and let us know what the system is doing. If it can be fixed, we’ll tell you.
+            If it needs to be replaced, we’ll tell you that too.
+          </p>
+
+          <div class="info-list">
+            <div class="info-row">
+              <span class="info-label">Phone</span>
+              <span class="info-value">(770) 480-3351</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Service Area</span>
+              <span class="info-value">Mableton and surrounding areas</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">What We Handle</span>
+              <span class="info-value">AC repair, heating repair, installs, maintenance</span>
+            </div>
+          </div>
+
+          <a href="tel:7704803351" class="btn btn-primary" style="width:100%;">Call Certified Maintenance</a>
+          <p class="hero-note" style="margin-top:12px;">Fast response when available. Straight pricing. No runaround.</p>
+        </div>
+
+        <div class="hero-image">
+          <img src="images/hvac-truck.jpg" alt="HVAC technician standing in front of service van">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container owner-wrap">
+      <div class="owner-left">
+        <div class="owner-photo">
+          <img src="images/family-happy.jpg" alt="Happy family enjoying a comfortable home">
+        </div>
+
+        <div class="owner-card">
+          <div class="section-kicker">About</div>
+          <h3>Local. Straightforward. No games.</h3>
+          <p>
+            My name is Melvin, and I run Certified Maintenance. We work on heating and cooling systems
+            for homeowners and small businesses in Mableton and nearby areas.
+          </p>
+          <p>
+            If something’s wrong with your unit, we’ll tell you what it is, what needs to be done,
+            and what it’s going to cost. No pressure and no trying to sell you stuff you don’t need.
+          </p>
+          <p>
+            Some calls are simple fixes. Some are bigger jobs. Either way, the goal is the same:
+            get your system working the way it should.
+          </p>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <h3>What people usually call us for</h3>
+        <ul class="side-list">
+          <li>AC blowing warm air</li>
+          <li>Unit not turning on</li>
+          <li>Furnace not heating properly</li>
+          <li>System making noise or short cycling</li>
+          <li>Old unit replacement</li>
+          <li>Regular maintenance before the season changes</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-kicker">Services</div>
+      <h2 class="section-title">What we handle</h2>
+      <p class="section-desc">
+        If your air or heat is not doing what it’s supposed to do, that’s the place to start.
+        You do not need to know exactly what’s wrong before calling.
+      </p>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>AC Repair</h3>
+          <p>
+            If the system is blowing warm air, freezing up, leaking, or not keeping up,
+            we’ll track down the issue and get it fixed.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <h3>Heating Repair</h3>
+          <p>
+            Furnace not heating, weak airflow, odd smells, strange noises, or system shutdowns.
+            We handle common heating issues without the fluff.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <h3>New System Installation</h3>
+          <p>
+            If your unit is too far gone or keeps costing you money, we can quote a replacement
+            and install a system that fits the property.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <h3>Maintenance</h3>
+          <p>
+            Regular tune-ups help catch small issues early and keep the system running more efficiently,
+            especially before summer and winter hit hard.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <h3>Ductless and Mini Split Systems</h3>
+          <p>
+            Good for garages, additions, offices, and spaces that need their own temperature control
+            without a full duct setup.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <h3>Residential and Commercial</h3>
+          <p>
+            We work with both homeowners and smaller commercial properties that need dependable HVAC service
+            without a bunch of back and forth.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-us">
+    <div class="container">
+      <div class="section-kicker">Why people call us</div>
+      <h2 class="section-title">Simple. Honest. Reliable.</h2>
+      <p class="section-desc">
+        Most people are not looking for a fancy website speech. They just want someone to answer,
+        show up, and do the job right. That’s the lane.
+      </p>
+
+      <div class="why-grid">
+        <div class="why-item">
+          <h3>We actually answer the phone</h3>
+          <p>
+            If we’re available, you’re getting a real response, not a bunch of waiting around wondering what’s next.
+          </p>
+        </div>
+
+        <div class="why-item">
+          <h3>Clear pricing</h3>
+          <p>
+            You’ll know what the issue is and what the cost looks like before work starts.
+          </p>
+        </div>
+
+        <div class="why-item">
+          <h3>No unnecessary upselling</h3>
+          <p>
+            If it can be repaired, we’ll tell you. If replacement makes more sense, we’ll tell you that too.
+          </p>
+        </div>
+
+        <div class="why-item">
+          <h3>Local service area</h3>
+          <p>
+            We work around Mableton and nearby cities, so we know the area and the kind of calls that come with it.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="container">
+      <div class="section-kicker">Service Area</div>
+      <h2 class="section-title">Serving Mableton and nearby areas</h2>
+      <p class="section-desc">
+        If you’re nearby and need help with heating or cooling, give us a call and see if we can get to you.
+      </p>
+
+      <div class="area-list">
+        <span class="area-pill">Mableton</span>
+        <span class="area-pill">Austell</span>
+        <span class="area-pill">Smyrna</span>
+        <span class="area-pill">Lithia Springs</span>
+        <span class="area-pill">Douglasville</span>
+        <span class="area-pill">Marietta</span>
+        <span class="area-pill">Powder Springs</span>
+        <span class="area-pill">Hiram</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section" id="contact">
+    <div class="container cta-stack">
+      <div class="cta-photo">
+        <img src="images/hvac-clipboard.jpg" alt="HVAC technician reviewing service details with homeowners">
+      </div>
+
+      <div class="cta-box">
+        <h3>Need it fixed today?</h3>
+        <p>
+          Call or text and let us know what’s going on with the system.
+          We’ll tell you the next best step without making it weird.
+        </p>
+
+        <div class="hero-btns" style="justify-content:center; margin-bottom:0;">
+          <a href="tel:7704803351" class="btn btn-primary">(770) 480-3351</a>
+          <a href="sms:7704803351" class="btn btn-secondary">Send a Text</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <h3>Certified Maintenance</h3>
+          <p>
+            Heating and cooling service for Mableton and surrounding areas.
+            Repairs, installs, and maintenance with a straightforward approach.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#services">AC Repair</a>
+          <a href="#services">Heating Repair</a>
+          <a href="#services">System Installation</a>
+          <a href="#services">Maintenance</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:7704803351">(770) 480-3351</a>
+          <p>Mableton, GA</p>
+          <p>Serving nearby areas</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 Certified Maintenance. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
